@@ -1,0 +1,121 @@
+/* estrutura padrao */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.shrikhand-regular {
+  font-family: "Shrikhand", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+/* corpo do projeto */
+body {
+    /* background-image: url(imagens/icone-de-logotipo-de-vetor-do-instagram-logotipo-de-midia-social_901408-392.avif);
+    background-repeat: no-repeat;
+    background-position: center center; */
+    height: 100vh;
+    background-color: oklch(29.969% 0.10474 260.624);
+    color: black;
+    margin: 4%;
+}
+
+/* interface */
+header {
+    padding: 40px 4px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* botoes de navegacao */
+header a {
+    color: aliceblue;
+    text-decoration: none;
+}
+
+header nav ul {
+    list-style-type: none;
+}
+
+header nav ul li {
+    display: inline-block;
+    padding: 0 40px;
+}
+
+header .btn-contato button {
+    padding: 8px 30px;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 14px;
+    border: 3px solid black;
+}
+
+/* main completo */
+.apresentacao {
+    padding: 40px 4px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* section do titulo */
+.apresentacao-titulo {
+    display: flex;
+    flex-direction: column;
+    margin: 10% 4%;
+    font-size: 25px;
+    height: 80vh;
+    gap: 25px;
+}
+
+.apresentacao-titulo h1 {
+    font-size: 80px;
+    font-family: "Shrikhand", serif;
+}
+
+.apresentacao-titulo p {
+    color: silver;
+}
+
+/* links das redes sociais */
+main a {
+    color: black;
+    background-color: aliceblue;
+    padding: 7px;
+    border-radius: 3px;
+    border: 2px solid black;
+}
+
+/* .botao-link {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+} */
+
+.links {
+    display: flex;
+    justify-content: space-between;
+    /* align-items: center; */
+    gap: 40px;
+    margin: 200px 0 0 0px ;
+}
+
+/* minha foto */
+.foto {
+    margin: -200px 0 0 0;
+}
+
+/* rodape da pagina */
+.rodape {
+    display: flex;
+    justify-content: center;
+    margin: 1%;
+    padding: 1.5%;
+    font-size: 20px;
+    background-color: aliceblue;
+    
+}
